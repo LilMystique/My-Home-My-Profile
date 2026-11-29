@@ -17,8 +17,8 @@ function Wordmark({ tone, className }) {
       <text x="150" y="34" textAnchor="middle" fill="currentColor" fontFamily="Inter, system-ui, sans-serif" fontWeight="800" fontSize="34" letterSpacing="1">
         SIMON NKWABI
       </text>
-      <text x="150" y="58" textAnchor="middle" fill="currentColor" fontFamily="Inter, system-ui, sans-serif" fontWeight="600" fontSize="12.5" letterSpacing="5.2" opacity="0.75">
-        SOFTWARE DEVELOPER
+      <text x="150" y="58" textAnchor="middle" fill="currentColor" fontFamily="Inter, system-ui, sans-serif" fontWeight="600" fontSize="10.5" letterSpacing="2.4" opacity="0.75">
+        PRODUCT &amp; BUSINESS DEVELOPMENT
       </text>
     </svg>
   );

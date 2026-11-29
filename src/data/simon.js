@@ -7,11 +7,11 @@ import { CONTACT, UI } from "./content.js";
 export const PERSON = {
   name: "Simon Nkwabi Ng'wanakilala",
   short: "Simon Nkwabi",
-  role: { en: "Software developer and marketing professional", sw: "Msanidi programu na mtaalamu wa masoko" },
+  role: { en: "Product and Business Development", sw: "Ukuzaji wa Bidhaa na Biashara" },
   location: { en: "Dar es Salaam, Tanzania", sw: "Dar es Salaam, Tanzania" },
   bio: {
-    en: "I build software products for the Tanzanian and East African markets, backed by six years in marketing, business development and sales. I have designed and delivered point-of-sale, school management and vehicle import systems, and I know how to take a product to the people who will use it.",
-    sw: "Ninatengeneza programu kwa masoko ya Tanzania na Afrika Mashariki, nikiwa na uzoefu wa miaka sita katika masoko, ukuzaji wa biashara na mauzo. Nimebuni na kukamilisha mifumo ya mauzo (POS), usimamizi wa shule na uagizaji wa magari, na ninajua jinsi ya kufikisha bidhaa kwa watu watakaoitumia.",
+    en: "I build digital products for the Tanzanian and East African markets and grow the businesses behind them. I shape each product, build it with modern AI development tools, launch it and take it to market, backed by six years in marketing, business development and sales. My work includes point-of-sale, school management and vehicle import systems.",
+    sw: "Ninatengeneza bidhaa za kidijitali kwa masoko ya Tanzania na Afrika Mashariki na kukuza biashara zinazozimiliki. Ninabuni kila bidhaa, kuijenga kwa zana za kisasa za AI, kuizindua na kuifikisha sokoni, nikiwa na uzoefu wa miaka sita katika masoko, ukuzaji wa biashara na mauzo. Kazi zangu ni pamoja na mifumo ya mauzo (POS), usimamizi wa shule na uagizaji wa magari.",
   },
   experience: [
     {
@@ -63,7 +63,7 @@ export const PERSON = {
   ],
   skills: [
     {
-      title: { en: "Development", sw: "Utengenezaji wa programu" },
+      title: { en: "Product building", sw: "Ujenzi wa bidhaa" },
       items: ["React", "Next.js", "Vite", "Supabase", "Tailwind CSS", "Progressive web apps", "Mobile money integration"],
     },
     {
@@ -102,13 +102,13 @@ if (IS_SIMON) {
   UI.nav.cta = { en: "Get in touch", sw: "Wasiliana nami" };
 
   UI.hero.tags = [
-    { en: "Developer", sw: "Msanidi" },
-    { en: "Marketer", sw: "Masoko" },
-    { en: "Designer", sw: "Mbunifu" },
+    { en: "Products", sw: "Bidhaa" },
+    { en: "Business", sw: "Biashara" },
+    { en: "Growth", sw: "Ukuaji" },
   ];
   UI.hero.lead = {
-    en: "I'm Simon Nkwabi, a software developer and marketing professional in Dar es Salaam. I design and build products for Tanzanian businesses, and I know how to sell them.",
-    sw: "Mimi ni Simon Nkwabi, msanidi programu na mtaalamu wa masoko jijini Dar es Salaam. Ninabuni na kujenga bidhaa kwa biashara za Tanzania, na ninajua jinsi ya kuziuza.",
+    en: "I'm Simon Nkwabi, in product and business development in Dar es Salaam. I build digital products and grow the businesses behind them.",
+    sw: "Mimi ni Simon Nkwabi, ninashughulika na ukuzaji wa bidhaa na biashara jijini Dar es Salaam. Ninajenga bidhaa za kidijitali na kukuza biashara zinazozimiliki.",
   };
   UI.hero.primary = { en: "Get in touch", sw: "Wasiliana nami" };
   UI.hero.secondary = { en: "See my work", sw: "Tazama kazi zangu" };
@@ -148,14 +148,14 @@ if (IS_SIMON) {
   UI.contact.waDefault = { en: "an opportunity.", sw: "fursa." };
 
   UI.footer.tagline = {
-    en: "Software developer and marketing professional, Dar es Salaam.",
-    sw: "Msanidi programu na mtaalamu wa masoko, Dar es Salaam.",
+    en: "Product and business development, Dar es Salaam.",
+    sw: "Ukuzaji wa bidhaa na biashara, Dar es Salaam.",
   };
 
   if (typeof document !== "undefined") {
-    document.title = "Simon Nkwabi | Software developer and marketing professional";
+    document.title = "Simon Nkwabi | Product and Business Development";
     document
       .querySelector('meta[name="description"]')
-      ?.setAttribute("content", "Simon Nkwabi Ng'wanakilala, software developer and marketing professional in Dar es Salaam, Tanzania.");
+      ?.setAttribute("content", "Simon Nkwabi Ng'wanakilala, product and business development in Dar es Salaam, Tanzania.");
   }
 }
