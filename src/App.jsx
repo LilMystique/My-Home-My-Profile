@@ -6,6 +6,8 @@ import Marquee from "./components/Marquee.jsx";
 import Work from "./components/Work.jsx";
 import CaseStudy from "./components/CaseStudy.jsx";
 import Services from "./components/Services.jsx";
+import About from "./components/About.jsx";
+import { IS_SIMON } from "./lib/site.js";
 import Process from "./components/Process.jsx";
 import Clients from "./components/Clients.jsx";
 import Contact from "./components/Contact.jsx";
@@ -77,7 +79,7 @@ export default function App() {
           <Hero />
           <Marquee />
           <Work />
-          <Services />
+          {IS_SIMON ? <About /> : <Services />}
         </main>
       )}
       <Contact intent={intent} />

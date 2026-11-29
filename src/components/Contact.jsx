@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useLang } from "../lib/i18n.jsx";
+import { IS_SIMON } from "../lib/site.js";
 import { CONTACT, UI, waLink } from "../data/content.js";
 import { hasBackend, isPhone, normalizePhone, submitLead } from "../lib/leads.js";
 
@@ -74,7 +75,7 @@ export default function Contact({ intent }) {
         budget: null,
         message: form.message.trim() || null,
         lang,
-        source: intent ? `case:${intent.slug}` : "site",
+        source: (IS_SIMON ? "simon:" : "") + (intent ? `case:${intent.slug}` : "site"),
       });
       try {
         localStorage.setItem("lead_ts", String(Date.now()));

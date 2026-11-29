@@ -2,13 +2,20 @@ import { useEffect, useState } from "react";
 import { useLang } from "../lib/i18n.jsx";
 import { UI } from "../data/content.js";
 import Logo from "./Logo.jsx";
+import { IS_SIMON } from "../lib/site.js";
 
-const LINKS = [
-  ["work", UI.nav.work],
-  ["services", UI.nav.services],
-  ["process", UI.nav.process],
-  ["clients", UI.nav.clients],
-];
+const LINKS = IS_SIMON
+  ? [
+      ["work", UI.nav.work],
+      ["about", UI.nav.about],
+      ["clients", UI.nav.clients],
+    ]
+  : [
+      ["work", UI.nav.work],
+      ["services", UI.nav.services],
+      ["process", UI.nav.process],
+      ["clients", UI.nav.clients],
+    ];
 
 const isDark = () => {
   const t = document.documentElement.dataset.theme;
@@ -101,7 +108,7 @@ export default function Nav() {
             </button>
           </div>
 
-          <a href="#/" aria-label="Capricon Technologies" className="flex items-center">
+          <a href="#/" aria-label={IS_SIMON ? "Simon Nkwabi" : "Capricon Technologies"} className="flex items-center">
             <Logo className="h-8 md:h-9" />
           </a>
 

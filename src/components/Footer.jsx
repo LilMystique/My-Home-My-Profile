@@ -1,10 +1,12 @@
 import { useLang } from "../lib/i18n.jsx";
 import { CONTACT, UI, waLink } from "../data/content.js";
 import Logo from "./Logo.jsx";
+import { IS_SIMON } from "../lib/site.js";
 import darkLogo from "../assets/logo-dark.png";
 
 // Big faint wordmark along the bottom of the card, like a watermark.
 function Pattern() {
+  if (IS_SIMON) return null;
   return (
     <div className="pointer-events-none absolute inset-x-0 bottom-0 select-none overflow-hidden" aria-hidden="true">
       {["-4%", "-14%"].map((x, i) => (
@@ -75,7 +77,7 @@ export default function Footer() {
             <Pattern />
 
             <div className="relative flex flex-col items-center px-4 py-10 text-center md:py-12">
-              <a href="#/" aria-label="Capricon Technologies" className="inline-block">
+              <a href="#/" aria-label={CONTACT.company} className="inline-block">
                 <Logo tone="dark" className="h-11 md:h-12" />
               </a>
               <p className="mt-3 text-[13px] text-band-mute sm:text-sm">{tr(f.tagline)}</p>
