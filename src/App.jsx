@@ -13,6 +13,7 @@ import Clients from "./components/Clients.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import WhatsAppButton from "./components/WhatsAppButton.jsx";
+import CardPage from "./components/CardPage.jsx";
 
 // Routes: "#/work/<slug>" is a case study. Anything else is the home page,
 // where "#work", "#contact" and so on are plain in-page anchors.
@@ -23,7 +24,15 @@ function parse() {
   return sub ? { page: sub[1] } : { page: "home" };
 }
 
+// capricontech.com/simon is the business card page (NFC tap and card QR).
+const IS_CARD = typeof window !== "undefined" && /^\/simon\/?$/.test(window.location.pathname);
+
 export default function App() {
+  if (IS_CARD) return <CardPage />;
+  return <Site />;
+}
+
+function Site() {
   const [route, setRoute] = useState(parse);
   const [intent, setIntent] = useState(null);
   const pendingScroll = useRef(null);
